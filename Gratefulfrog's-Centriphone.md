@@ -4,9 +4,11 @@ So I did!  I used 4mm plywood and 16kg strength clear fishing line.
 
 This is what I made:
 
-![My Centriphone](https://lh3.googleusercontent.com/-nEvZbK72AC8/VtnrIRsJySI/AAAAAAAALeU/DyFfuOhFHag/s640-Ic42/IMG_20160304_202902.jpg)![My Centriphone](https://lh3.googleusercontent.com/-vFaeqCGWZDg/VtnrIZO4rQI/AAAAAAAALeU/R45_xCkrzfo/s640-Ic42/IMG_20160304_202854.jpg)
-
+[[https://github.com/gratefulfrog/centriphone/blob/master/images/IMG_20160304_202854.jpg|My Centriphone]]
+[[https://github.com/gratefulfrog/centriphone/blob/master/images/IMG_20160304_202902.jpg|My Centriphone]]
 
 And this is the result of the [first video shoot](https://youtu.be/fvXySayZUVg)!
 
-This is the link to the files for laser cutting: 
+This is the [link to the files for laser cutting](https://github.com/gratefulfrog/centriphone/tree/master/DIY-plans).
+
+Thanks Nico, for this great project!
