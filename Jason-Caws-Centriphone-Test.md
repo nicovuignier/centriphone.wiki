@@ -1,3 +1,7 @@
+https://youtu.be/QC43sMxLHIo 
+
+Using Centiphone 3D Printed model
+![](http://i.imgur.com/1Kr3vje.png)
+
 ![](http://i.imgur.com/PWho9GW.png)
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/QC43sMxLHIo" frameborder="0" allowfullscreen></iframe>
