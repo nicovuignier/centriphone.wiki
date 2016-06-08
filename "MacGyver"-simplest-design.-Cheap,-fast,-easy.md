@@ -2,7 +2,7 @@ Hey guys! This is the design I conceived to build a Centriphone or Centripro in 
 
 [https://www.youtube.com/watch?v=M0f8ETUODEI](https://www.youtube.com/watch?v=M0f8ETUODEI)
 
-**Centriphone/Pro in 5 minutes for , and no tools! Easiest way to build one.**
+**Centriphone/Pro in 5 minutes for $1 and no tools! Easiest way to build one.**
 
 ![MacGyver centriphone design](https://i.ytimg.com/vi/M0f8ETUODEI/mqdefault.jpg)
 
