@@ -1,6 +1,7 @@
-Hey guys! This is the design I conceived to build a Centriphone or Centripro in the next 5-10 minutes without buying anything, just need fishing line or string. These plans are the simplest and cheapest of any I've seen because the clever design doesn't require the tedious and time-consuming construction of fins. No tools required but scissors! And it avoids all that bulkiness and can slide into the back pocket of your pants. I think keep it simple is best! https://www.youtube.com/watch?v=M0f8ETUODEI
+Hey guys! This is the design I conceived to build a Centriphone or Centripro in the next 5-10 minutes without buying anything, just need fishing line or string. These plans are the simplest and cheapest of any I've seen because the clever design doesn't require the tedious and time-consuming construction of fins. No tools required but scissors! And it avoids all that bulkiness and can slide into the back pocket of your pants. I think keep it simple is best! 
 
 [https://www.youtube.com/watch?v=M0f8ETUODEI](https://www.youtube.com/watch?v=M0f8ETUODEI)
+
 Centriphone/Pro in 5 minutes for $1, and no tools! Easiest way to build one.
 
 ![MacGyver centriphone design](https://i.ytimg.com/vi/M0f8ETUODEI/mqdefault.jpg)
